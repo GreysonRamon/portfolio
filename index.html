@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- ============================================================
+         PORTFÓLIO — GREYSON RAMON DE ABREU SILVA
+         ------------------------------------------------------------
+         Site estático (HTML + CSS + JavaScript). Para ver, basta
+         abrir este arquivo index.html no navegador, ou publicar
+         a pasta no GitHub Pages.
+
+         Estrutura do projeto:
+         - index.html          -> esta página (conteúdo e seções)
+         - assets/css/style.css -> toda a aparência do site
+         - assets/js/script.js  -> efeito de digitação e menu mobile
+         - assets/img/          -> foto de perfil (ver LEIA-ME.txt)
+
+         COMO TROCAR A FOTO: salve sua foto como
+         assets/img/foto-perfil.jpg. A página já está preparada:
+         se o arquivo existir, a foto aparece; se não existir,
+         aparecem suas iniciais "GA" no lugar, sem erro.
+         ============================================================ -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfólio de Greyson Ramon de Abreu Silva — Técnico em Informática: Suporte de TI & Helpdesk, Hardware, Redes e Desenvolvimento Web. Recife, Pernambuco.">
+    <title>Greyson Ramon de Abreu Silva — Portfólio</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- ============ CABEÇALHO / MENU ============ -->
+    <!-- Menu fixo no topo, com links para as seções da página. -->
+    <header class="cabecalho">
+        <a class="logo" href="#inicio">GA<span>.</span></a>
+
+        <!-- Botão do menu no celular (as três barrinhas). -->
+        <button class="menu-botao" id="menu-botao" aria-label="Abrir menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="menu" id="menu">
+            <a href="#sobre">Sobre</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#experiencia">Experiência</a>
+            <a href="#formacao">Formação</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ============ INÍCIO / APRESENTAÇÃO ============ -->
+        <section class="heroi" id="inicio">
+            <div class="heroi-texto">
+                <p class="saudacao">Olá, eu sou</p>
+                <h1>Greyson Ramon de Abreu Silva</h1>
+
+                <!-- O texto aqui dentro é trocado pelo JavaScript,
+                     que digita uma frase de cada vez (efeito de máquina
+                     de escrever). As frases estão no script.js. -->
+                <h2><span id="texto-digitado"></span><span class="cursor">|</span></h2>
+
+                <p class="resumo">Técnico em Informática | Suporte de TI &amp; Helpdesk | Hardware, Redes e Desenvolvimento Web — Recife, Pernambuco.</p>
+
+                <div class="botoes">
+                    <a class="botao botao-principal" href="#projetos">Ver projetos</a>
+                    <a class="botao botao-secundario" href="#contato">Entrar em contato</a>
+                </div>
+            </div>
+
+            <!-- FOTO DE PERFIL
+                 Coloque sua foto em assets/img/foto-perfil.jpg.
+                 Enquanto não houver foto, o navegador esconde a imagem
+                 (onerror) e mostra suas iniciais "GA" no círculo. -->
+            <div class="heroi-foto">
+                <div class="foto-iniciais" id="foto-iniciais" aria-hidden="true">GA</div>
+                <img src="assets/img/foto-perfil.jpg" alt="Foto de Greyson Ramon de Abreu Silva"
+                     onerror="this.style.display='none'">
+            </div>
+        </section>
+
+        <!-- ============ SOBRE ============ -->
+        <section class="secao" id="sobre">
+            <h2 class="secao-titulo">Sobre mim</h2>
+            <p>
+                Sou técnico em informática com experiência em suporte e infraestrutura de TI.
+                No estágio da SECTI-PE, no Espaço Ciência em Olinda, cuidei da rede e da
+                manutenção de computadores, com helpdesk e administração de rede.
+                Tenho formação básica em cibersegurança pela CESAR School e desenvolvo para a web
+                com HTML, CSS, JavaScript e Python, além de back-end e APIs.
+            </p>
+            <p>
+                Hoje atuo como freelancer, com manutenção de computadores e desenvolvimento de
+                sites básicos e portfólios para clientes. Busco vagas de suporte e helpdesk,
+                em formato presencial, híbrido ou remoto.
+            </p>
+            <ul class="sobre-info">
+                <li><strong>Local:</strong> Recife, Pernambuco, Brasil</li>
+                <li><strong>Área:</strong> Suporte de TI &amp; Desenvolvimento Web</li>
+                <li><strong>Disponibilidade:</strong> presencial, híbrido ou remoto</li>
+            </ul>
+        </section>
+
+        <!-- ============ HABILIDADES ============ -->
+        <section class="secao" id="habilidades">
+            <h2 class="secao-titulo">Habilidades</h2>
+
+            <h3>Suporte &amp; Infraestrutura</h3>
+            <ul class="tags">
+                <li>Suporte Técnico</li>
+                <li>Help Desk</li>
+                <li>Diagnóstico e Suporte de Hardware</li>
+                <li>Gerenciamento de Redes LAN/WAN</li>
+                <li>Sistemas Operacionais e Manutenção de Servidores</li>
+            </ul>
+
+            <h3>Desenvolvimento</h3>
+            <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>PHP</li>
+                <li>MySQL / MariaDB</li>
+                <li>XAMPP</li>
+            </ul>
+        </section>
+
+        <!-- ============ PROJETOS ============ -->
+        <section class="secao" id="projetos">
+            <h2 class="secao-titulo">Projetos</h2>
+            <p class="secao-subtitulo">Projetos que desenvolvi para aprender e para clientes. Clique para ver o código no GitHub.</p>
+
+            <div class="grade-projetos">
+                <!-- Projeto 1 -->
+                <article class="cartao-projeto">
+                    <h3>Sabor Encantado</h3>
+                    <p>Loja de pedidos por WhatsApp para salgados, doces e kits festa, com cardápio, carrinho e taxa de entrega por região.</p>
+                    <p class="tecnologias">PHP &middot; MySQL &middot; HTML &middot; CSS &middot; JavaScript</p>
+                    <a class="link-projeto" href="https://github.com/GreysonRamon/sabor-encantado" target="_blank" rel="noopener">Ver no GitHub &rarr;</a>
+                </article>
+
+                <!-- Projeto 2 -->
+                <article class="cartao-projeto">
+                    <h3>SoBellas Personalizados</h3>
+                    <p>Loja de personalizados para festas com pedido por WhatsApp, temas padrão ou personalizados com nome e idade.</p>
+                    <p class="tecnologias">PHP &middot; MySQL &middot; HTML &middot; CSS &middot; JavaScript</p>
+                    <a class="link-projeto" href="https://github.com/GreysonRamon/sobellas-personalizados" target="_blank" rel="noopener">Ver no GitHub &rarr;</a>
+                </article>
+
+                <!-- Projeto 3 (repositório ainda será criado: sem link por enquanto) -->
+                <article class="cartao-projeto">
+                    <h3>Jogo da Velha</h3>
+                    <p>Jogo da velha feito em HTML, CSS e JavaScript durante um curso de imersão, para praticar lógica e interação com a página.</p>
+                    <p class="tecnologias">HTML &middot; CSS &middot; JavaScript</p>
+                    <span class="em-breve">Em breve no GitHub</span>
+                </article>
+
+                <!-- Projeto 4 (repositório ainda será criado: sem link por enquanto) -->
+                <article class="cartao-projeto">
+                    <h3>Site de Restaurante</h3>
+                    <p>Site de restaurante com cardápio e galeria de fotos, feito em HTML, CSS e JavaScript durante um curso de imersão.</p>
+                    <p class="tecnologias">HTML &middot; CSS &middot; JavaScript</p>
+                    <span class="em-breve">Em breve no GitHub</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ EXPERIÊNCIA ============ -->
+        <section class="secao" id="experiencia">
+            <h2 class="secao-titulo">Experiência</h2>
+
+            <div class="linha-tempo">
+                <article class="item-tempo">
+                    <p class="periodo">abr/2026 — atual</p>
+                    <h3>Técnico de Informática Freelancer</h3>
+                    <p>Manutenção preventiva e corretiva de computadores e desenvolvimento de sites básicos e portfólios para clientes.</p>
+                </article>
+
+                <article class="item-tempo">
+                    <p class="periodo">jul/2024 — jun/2025</p>
+                    <h3>Estagiário — SECTI-PE</h3>
+                    <p>Espaço Ciência, Olinda. Responsável pela rede e manutenção de computadores, helpdesk, manutenção de hardware e software e administração de rede.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ FORMAÇÃO ============ -->
+        <section class="secao" id="formacao">
+            <h2 class="secao-titulo">Formação</h2>
+
+            <ul class="lista-formacao">
+                <li>
+                    <strong>Engenharia de Software</strong> — Centro Universitário UniFatecie
+                    <span>Em andamento &middot; jun/2025 — jun/2029</span>
+                </li>
+                <li>
+                    <strong>Técnico em Informática</strong> — Senai/PE
+                    <span>fev/2023 — ago/2024</span>
+                </li>
+                <li>
+                    <strong>Cibersegurança — formação FAST, nível básico</strong> — CESAR School
+                    <span>ago — nov/2024</span>
+                </li>
+                <li>
+                    <strong>Back End</strong> — SENAI/SC
+                    <span>abr — mai/2023</span>
+                </li>
+                <li>
+                    <strong>Front End</strong> — SENAI/SC
+                    <span>abr — mai/2023</span>
+                </li>
+            </ul>
+
+            <h3>Certificação</h3>
+            <p class="certificacao"><strong>Introduction to Cybersecurity</strong> — Cisco &middot; nov/2024</p>
+        </section>
+
+        <!-- ============ CONTATO ============ -->
+        <section class="secao" id="contato">
+            <h2 class="secao-titulo">Contato</h2>
+            <p class="secao-subtitulo">Quer falar sobre uma vaga, um projeto ou um freela? Me chama por um destes canais:</p>
+
+            <div class="grade-contato">
+                <a class="cartao-contato" href="mailto:greyson2006@gmail.com">
+                    <strong>E-mail</strong>
+                    <span>greyson2006@gmail.com</span>
+                </a>
+                <a class="cartao-contato" href="https://www.linkedin.com/in/greyson-abreu/" target="_blank" rel="noopener">
+                    <strong>LinkedIn</strong>
+                    <span>linkedin.com/in/greyson-abreu</span>
+                </a>
+                <a class="cartao-contato" href="https://github.com/GreysonRamon" target="_blank" rel="noopener">
+                    <strong>GitHub</strong>
+                    <span>github.com/GreysonRamon</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ RODAPÉ ============ -->
+    <footer class="rodape">
+        <p>&copy; <span id="ano">2026</span> Greyson Ramon de Abreu Silva — Recife, Pernambuco.</p>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# .gitignore — Portfólio (site estático)
+# Arquivos que o Git NÃO deve enviar ao GitHub.
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos temporários de editores
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
