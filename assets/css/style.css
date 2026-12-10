@@ -1,0 +1,492 @@
+/* ==========================================================================
+   PORTFÓLIO — GREYSON RAMON DE ABREU SILVA
+   --------------------------------------------------------------------------
+   Este arquivo cuida de TODA a aparência do site: cores, fontes,
+   espaçamentos e o layout de cada seção. O conteúdo (textos, links)
+   fica no index.html; aqui só dizemos COMO ele deve aparecer.
+
+   CORES: tema escuro azul-marinho (profissional, na linha do banner
+   do LinkedIn dele), com azul claro como cor de destaque.
+   ========================================================================== */
+
+/* --- Base: tira as margens padrão do navegador e deixa o tamanho
+       das caixas previsível (padding não estoura a largura). --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* rola suave ao clicar nos links do menu */
+    scroll-padding-top: 70px; /* o menu fixo não cobre o título da seção */
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif; /* fonte simples, presente em todo PC */
+    background-color: #0b1220; /* azul-marinho bem escuro (fundo) */
+    color: #e2e8f0;            /* cinza bem claro (texto) */
+    line-height: 1.6;
+}
+
+/* --- Links e títulos --- */
+a {
+    color: #38bdf8; /* azul claro (destaque) */
+    text-decoration: none;
+}
+
+h1, h2, h3 {
+    color: #f8fafc; /* branco para os títulos */
+    line-height: 1.3;
+}
+
+/* ==========================================================================
+   CABEÇALHO / MENU (fixo no topo)
+   ========================================================================== */
+.cabecalho {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 5%;
+    background-color: rgba(11, 18, 32, 0.95); /* mesmo azul do fundo, quase opaco */
+    border-bottom: 1px solid #1e293b;
+    z-index: 100; /* fica por cima do resto ao rolar a página */
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #f8fafc;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.menu {
+    display: flex;
+    gap: 24px;
+}
+
+.menu a {
+    color: #cbd5e1;
+    font-size: 0.95rem;
+}
+
+.menu a:hover {
+    color: #38bdf8;
+}
+
+/* Botão do menu no celular: escondido no computador, aparece só em tela pequena. */
+.menu-botao {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+}
+
+.menu-botao span {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: #f8fafc;
+}
+
+/* ==========================================================================
+   CONTEÚDO GERAL
+   ========================================================================== */
+main {
+    max-width: 1000px;
+    margin: 0 auto; /* centraliza o conteúdo */
+    padding: 0 5%;
+}
+
+.secao {
+    padding: 70px 0;
+    border-top: 1px solid #1e293b; /* linha fina separando as seções */
+}
+
+.secao-titulo {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #38bdf8; /* risquinho azul embaixo do título */
+    display: inline-block;
+}
+
+.secao-subtitulo {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.secao h3 {
+    margin: 24px 0 12px;
+    font-size: 1.15rem;
+}
+
+.secao p {
+    margin-bottom: 14px;
+}
+
+/* ==========================================================================
+   HERÓI (apresentação inicial)
+   ========================================================================== */
+.heroi {
+    min-height: 100vh; /* ocupa a tela inteira na abertura */
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding-top: 90px; /* espaço para não ficar embaixo do menu fixo */
+}
+
+.heroi-texto {
+    flex: 1;
+}
+
+.saudacao {
+    color: #38bdf8;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.heroi h1 {
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+}
+
+.heroi h2 {
+    font-size: 1.4rem;
+    color: #38bdf8;
+    min-height: 2rem; /* reserva altura para o texto digitado não pular a página */
+    margin-bottom: 18px;
+}
+
+/* Barrinha piscando depois do texto digitado (efeito de cursor). */
+.cursor {
+    display: inline-block;
+    animation: piscar 1s step-end infinite;
+}
+
+@keyframes piscar {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.resumo {
+    color: #94a3b8;
+    margin-bottom: 28px;
+}
+
+.botoes {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.botao {
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    border: 1px solid #38bdf8;
+}
+
+.botao-principal {
+    background-color: #38bdf8;
+    color: #0b1220;
+}
+
+.botao-principal:hover {
+    background-color: #7dd3fc;
+}
+
+.botao-secundario {
+    color: #38bdf8;
+}
+
+.botao-secundario:hover {
+    background-color: #1e293b;
+}
+
+/* --- Foto de perfil (círculo) --- */
+.heroi-foto {
+    position: relative;
+    width: 260px;
+    height: 260px;
+    flex-shrink: 0; /* não deixa a foto esmagar em tela menor */
+}
+
+.heroi-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* corta a foto para caber no círculo sem distorcer */
+    border-radius: 50%;
+    border: 4px solid #38bdf8;
+    position: relative;
+}
+
+/* Iniciais "GA" que aparecem no lugar da foto enquanto ela não existe. */
+.foto-iniciais {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 4px solid #38bdf8;
+    background-color: #1e293b;
+    color: #38bdf8;
+    font-size: 4rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ==========================================================================
+   SOBRE
+   ========================================================================== */
+.sobre-info {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.sobre-info li {
+    padding: 8px 0;
+    border-bottom: 1px solid #1e293b;
+}
+
+.sobre-info strong {
+    color: #f8fafc;
+}
+
+/* ==========================================================================
+   HABILIDADES (etiquetas)
+   ========================================================================== */
+.tags {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tags li {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    padding: 8px 14px;
+    border-radius: 20px; /* formato de "pílula" */
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   PROJETOS (cartões em grade)
+   ========================================================================== */
+.grade-projetos {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* duas colunas no computador */
+    gap: 20px;
+}
+
+.cartao-projeto {
+    background-color: #111c33;
+    border: 1px solid #1e293b;
+    border-radius: 10px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.cartao-projeto h3 {
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+
+.cartao-projeto p {
+    color: #cbd5e1;
+}
+
+.tecnologias {
+    font-size: 0.85rem;
+    color: #94a3b8 !important;
+}
+
+.link-projeto {
+    margin-top: auto; /* empurra o link para o fim do cartão */
+    padding-top: 14px;
+    font-weight: bold;
+}
+
+.link-projeto:hover {
+    text-decoration: underline;
+}
+
+/* Texto usado nos projetos sem link (repositório ainda será criado). */
+.em-breve {
+    margin-top: auto;
+    padding-top: 14px;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   EXPERIÊNCIA (linha do tempo simples)
+   ========================================================================== */
+.linha-tempo {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.item-tempo {
+    border-left: 3px solid #38bdf8; /* risca azul na lateral */
+    padding-left: 20px;
+}
+
+.periodo {
+    color: #38bdf8;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 4px !important;
+}
+
+.item-tempo h3 {
+    margin-bottom: 6px;
+}
+
+/* ==========================================================================
+   FORMAÇÃO
+   ========================================================================== */
+.lista-formacao {
+    list-style: none;
+}
+
+.lista-formacao li {
+    padding: 14px 0;
+    border-bottom: 1px solid #1e293b;
+}
+
+.lista-formacao li span {
+    display: block;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.certificacao {
+    background-color: #111c33;
+    border: 1px solid #1e293b;
+    border-radius: 10px;
+    padding: 16px 20px;
+}
+
+/* ==========================================================================
+   CONTATO
+   ========================================================================== */
+.grade-contato {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* três colunas no computador */
+    gap: 16px;
+}
+
+.cartao-contato {
+    background-color: #111c33;
+    border: 1px solid #1e293b;
+    border-radius: 10px;
+    padding: 20px;
+    color: #e2e8f0;
+    word-break: break-word; /* e-mail longo não estoura o cartão */
+}
+
+.cartao-contato:hover {
+    border-color: #38bdf8;
+}
+
+.cartao-contato strong {
+    display: block;
+    color: #38bdf8;
+    margin-bottom: 4px;
+}
+
+.cartao-contato span {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+}
+
+/* ==========================================================================
+   RODAPÉ
+   ========================================================================== */
+.rodape {
+    text-align: center;
+    padding: 30px 5%;
+    border-top: 1px solid #1e293b;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   RESPONSIVO — ajustes para o CELULAR (telas até 700px)
+   ========================================================================== */
+@media (max-width: 700px) {
+
+    /* Menu: vira lista vertical que abre/fecha pelo botão. */
+    .menu-botao {
+        display: flex;
+    }
+
+    .menu {
+        display: none; /* escondido até abrir */
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        gap: 0;
+        background-color: #0b1220;
+        border-bottom: 1px solid #1e293b;
+    }
+
+    .menu.aberto {
+        display: flex; /* classe que o JavaScript liga/desliga */
+    }
+
+    .menu a {
+        padding: 14px 5%;
+        border-top: 1px solid #1e293b;
+    }
+
+    /* Herói: foto em cima, texto embaixo, centralizado. */
+    .heroi {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+        padding-top: 110px;
+    }
+
+    .heroi h1 {
+        font-size: 1.9rem;
+    }
+
+    .heroi-foto {
+        width: 180px;
+        height: 180px;
+    }
+
+    .foto-iniciais {
+        font-size: 3rem;
+    }
+
+    .botoes {
+        justify-content: center;
+    }
+
+    /* Grades de projetos e contato viram uma coluna só. */
+    .grade-projetos,
+    .grade-contato {
+        grid-template-columns: 1fr;
+    }
+}
