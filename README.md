@@ -18,7 +18,7 @@ GitHub Pages (ou qualquer hospedagem de site estático).
 - **Início** — apresentação com foto, nome e efeito de digitação
 - **Sobre** — resumo profissional
 - **Habilidades** — suporte/infraestrutura e desenvolvimento
-- **Projetos** — Sabor Encantado, SoBellas Personalizados, Jogo da Velha e Site de Restaurante
+- **Projetos** — Sabor Encantado, SoBellas Personalizados, Jogo da Velha, Site de Restaurante e Catálogo de Defeitos e Correções
 - **Experiência** — Freelancer (atual) e estágio SECTI-PE
 - **Formação** — UniFatecie, Senai/PE, CESAR School e SENAI/SC, mais a certificação Cisco
 - **Contato** — e-mail, LinkedIn e GitHub
